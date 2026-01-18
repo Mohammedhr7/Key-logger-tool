@@ -1,0 +1,33 @@
+Keylogger Project - How to Run
+
+Due to file system access issues, please follow these steps to run the keylogger:
+
+1. Make sure you have installed pynput:
+   pip install pynput
+
+2. To run the keylogger:
+   - Double-click on run_keylogger.bat
+   - Or run it from command line: .\run_keylogger.bat
+
+3. The program will give you options to choose between:
+   - Basic Keylogger: Simple key logging
+   - Advanced Keylogger: More detailed logging
+
+4. To stop the keylogger:
+   - Press the ESC key
+
+5. To view logs:
+   - Look in the 'logs' folder
+   - Or run view_logs.bat
+
+Important Notes:
+- This is for educational purposes only
+- Only run on systems you own or have permission to test
+- Be aware of local laws regarding keylogging
+- The logs are stored in the 'logs' directory as timestamped files
+
+Troubleshooting:
+If you encounter issues, make sure:
+1. You have administrative privileges
+2. Your antivirus is not blocking the program
+3. Python and pynput are properly installed
